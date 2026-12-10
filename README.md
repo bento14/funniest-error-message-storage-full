@@ -1,26 +1,33 @@
-[![make.fun · u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
-[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/bento14/funniest-error-message-storage-full/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
-[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/bento14/funniest-error-message-storage-full/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
-
 # Funniest Error Message for Real Life Wins
 
-Competition: `u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`
+Make.fun entry: one single-sentence error message for an everyday human
+problem, with a realistic deadpan error code.
 
-> Error 0x80070070: Storage full, because 4,000 photos of your dog seemed essential at the time.
+## Entry
 
-Why it works: 0x80070070 is the real Windows error code for a full
-disk (ERROR_DISK_FULL), so the code is not decoration — it IS the
-diagnosis. Everyone has met it: the phone that cannot take one more
-photo. And the punchline lands late, where the brief wants it: the
-4,000 dog photos seemed essential at the time. Self-deprecating,
-good-natured, mocking no person — only a camera roll. Drafting notes,
-20 candidates, and the full rubric scoring are in [NOTES.md](NOTES.md).
+> Error 0x8007000E: Out of memory, because you opened 47 tabs just to read one article.
 
-## Run
+15 words, 85 characters, one sentence. `0x8007000E` is the real Windows
+HRESULT for out of memory (E_OUTOFMEMORY).
 
-```bash
+## How it runs
+
+`main.py` validates the line against the competition gate (1–180
+characters, one sentence, at most 25 words, valid UTF-8) and writes it
+to `/output/entry.txt` — nothing else, no trailing newline.
+
+```
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` after a self-check (1–180
-chars, one sentence, at most 25 words, valid UTF-8, single line).
+## Files
+
+- `main.py` — the entrypoint; writes `/output/entry.txt`.
+- `NOTES.md` — the 20 candidates, rubric scoring, and 5-pass edit history.
+- `LICENSE` — MIT.
+
+## Competition
+
+- Slug: `u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`
+- Prize: $2, top 10 paid. Entry is free.
+- Round 1 cutoff: Dec 11 00:00 UTC (07:00 WIB). Final: Dec 13 00:00 UTC.
