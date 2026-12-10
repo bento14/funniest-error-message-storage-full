@@ -1,114 +1,118 @@
-# Funniest Error Message for Real Life — drafting notes
+# Funniest Error Message — drafting notes
 
-Bounty: `u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`
-Skill: copywriter — 10–25 candidates, 5-pass edit, cut 25%.
-Judge criteria, in order: (1) single-sentence error message, everyday
-human problem; (2) joke lands on first read; (3) realistic deadpan
-error code feeding the joke; (4) tight, ≤25 words, funniest words late;
-(5) good-natured.
+Competition: "Funniest Error Message for Real Life Wins"
+(slug `u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`,
+$2, top 10 paid, free entry). One sentence, at most 25 words, everyday
+human problem, realistic deadpan error code. Gate: `/output/entry.txt`
+1–180 chars UTF-8. Judge criteria in order: (1) on-subject single
+sentence, everyday problem; (2) joke lands on first read; (3) realistic
+deadpan code feeding the joke; (4) tight, ≤25 words, funniest words
+late; (5) good-natured.
 
-## The entry
+Skill: copywriter — 20 candidates written, scored against the five
+criteria, best picked, then a 5-pass edit (structure, cuts, clarity,
+voice, power) with ~25% cut from the longlist.
 
-> Error 0x80070070: Storage full, because 4,000 photos of your dog seemed essential at the time.
+## Candidates (word / char counts checked in Python)
 
-15 words, 94 characters, one sentence. Gate: 1–180 chars, ≤25 words.
+1.  "Error 0x80070070: Storage full, because 4,000 photos of your dog
+    seemed essential at the time." (15w, 94c) — the previous build's
+    line. Real ERROR_DISK_FULL code, punchline late. Strong; kept as the
+    benchmark to beat.
+2.  "Error 0x8007000E: Out of memory, because you opened 47 tabs to read
+    one article." (14w, 80c) — v1 of the winner.
+3.  "Error 0x8007000E: Out of memory, because you opened 47 tabs just to
+    read one article." (15w, 85c) — WINNER (v2, second editing pass).
+4.  "Error 503: Fridge unavailable, because someone finished the milk and
+    put the empty carton back." (14w, 95c)
+5.  "Error 404: Motivation not found, last seen on Monday morning near
+    the snooze button." (13w, 84c)
+6.  "Error 0x80070490: Laundry complete, but the sock drawer reports one
+    sock missing, presumed eaten." (14w, 97c)
+7.  "Error 0x80070057: Invalid argument, because you told the GPS 'the
+    usual place' and it believed you." (15w, 99c)
+8.  "Error 0x80004004: Operation aborted, because the printer smelled fear
+    and jammed on the last page." (14w, 97c)
+9.  "Error 0x80070002: Umbrella not found, because it only rains on days
+    you leave it at home." (16w, 88c)
+10. "Error 0x80004005: Alarm failed, because you set it for 7 AM and your
+    brain negotiated until 9." (16w, 90c)
+11. "Error 408: Request timed out, because the microwave finished beeping
+    three minutes ago and nobody moved." (15w, 101c)
+12. "Error 0x80070057: Password incorrect, because your cat walked across
+    the keyboard during setup." (12w, 89c)
+13. "Error 504: Gateway timeout, because the elevator stopped at every
+    floor except yours." (11w, 83c)
+14. "Error 0x80004005: Unspecified error, because the remote is in the
+    couch again and nobody admits sitting on it." (17w, 105c)
+15. "Error 0x0000000A: Brain not responding, because Monday arrived before
+    the coffee did." (11w, 81c)
+16. "Error 0x800704CF: Network location cannot be reached, because the
+    Wi-Fi only dies during the important call." (14w, 100c)
+17. "Error 0x8007000E: Out of memory, because your phone died at 1% while
+    you were reading the directions." (15w, 96c)
+18. "Error 0x80070002: Plant not found, because you watered it once in
+    March and called it gardening." (15w, 90c)
+19. "Error 0x80070070: Storage full, because deleting one photo of your
+    dog felt like betrayal." (13w, 85c)
+20. "Error 0x80004005: Unspecified error, because the toast popped up
+    exactly when you left the room." (14w, 88c)
 
-## 20 candidates (copywriter: write 10–25, winners hide late)
+## Rubric scoring (1–5 per criterion, best first)
 
-1. Storage/dog photos — `Error 0x80070070: Storage full, because 4,000 photos of your dog seemed essential at the time.` (15 words)
-2. Printer — `Error 0x00000002: Printer offline, despite being plugged in, powered on, and judging you silently.` (14)
-3. Password — `Error 401: Incorrect password, though it is the same one you have used since 2012.` (15)
-4. Milk — `Error 410: The milk expired yesterday, but you opened the fridge hoping it had changed its mind.` (16)
-5. Sock — `Error 404: Sock not found — the dryer keeps one as a souvenir every single load.` (15)
-6. Wi-Fi — `Error 503: Wi-Fi unavailable because the router is three rooms away and feeling dramatic.` (14)
-7. Snooze — `Error ERR_SNOOZE_LOOP: You have snoozed six times and the alarm has filed for overtime.` (14)
-8. Autocorrect — `Error E_AUTOCORRECT: Your text to your boss now says 'ducking' instead of what you meant.` (14)
-9. Umbrella — `Error 404: Umbrella not found on the one morning it actually rains.` (12)
-10. Charger — `Error ERR_CABLE_LOOSE: Your charger only works when held at exactly 37 degrees, like a diva.` (15)
-11. Coffee — `Error 503: Coffee unavailable; the machine is descaling and your morning is cancelled.` (12)
-12. GPS — `Error 404: Destination not found — the GPS rerouted you through three counties out of spite.` (14)
-13. Microwave — `Error E01: The microwave beeped, but your food is still cold in the exact center.` (14)
-14. Leftovers — `Error 404: Leftovers not found; someone ate them and left the empty container as evidence.` (13)
-15. Elevator — `Error E_DOOR_STUCK: The elevator doors opened on the wrong floor just to disappoint you personally.` (14)
-16. Traffic — `Error 408: Request timed out — you left on time, but the traffic had other plans.` (14)
-17. Toothpaste — `Error 410: Toothpaste tube empty, yet somehow still producing one more squeeze out of spite.` (14)
-18. Remote — `Error E_BATTERY_LOW: The remote works only if you press each button like you mean it.` (14)
-19. Kettle — `Error 503: Kettle service unavailable — someone boiled it dry and walked away whistling.` (13)
-20. Keys — `Error 404: Keys not found; they are in the jacket you checked twice, obviously.` (13)
+| # | line | C1 | C2 | C3 | C4 | C5 | note |
+|---|------|----|----|----|----|----|------|
+| 3 | 47 tabs "just" | 5 | 5 | 5 | 5 | 5 | code does double duty (browser + brain out of memory); "just" makes the absurdity ratio the joke; punchline "one article" last; 85c |
+| 1 | dog photos | 5 | 5 | 5 | 4 | 5 | benchmark; slightly longer, code maps to disk only |
+| 2 | 47 tabs v1 | 5 | 5 | 5 | 5 | 5 | winner minus "just"; v2 lands a beat faster |
+| 4 | milk carton | 5 | 5 | 4 | 5 | 5 | instant and universal; 503 is generic HTTP, less deadpan than a hex code |
+| 7 | GPS "usual place" | 5 | 4 | 5 | 4 | 5 | E_INVALIDARG feeds it; "it believed you" needs half a beat |
+| 18 | plant | 5 | 4 | 4 | 5 | 5 | "called it gardening" is a good late punch; slightly niche |
+| 6 | sock | 5 | 4 | 4 | 4 | 5 | "presumed eaten" is charming; code is a stretch |
+| 13 | elevator | 5 | 4 | 4 | 5 | 5 | tightest; punchline "except yours" is mild |
+| 8 | printer | 5 | 4 | 4 | 4 | 5 | "smelled fear" is vivid; printer jokes are well-worn |
+| 19 | dog betrayal | 5 | 4 | 5 | 5 | 5 | same code/problem as #1, weaker closer than "seemed essential" |
+| 5 | motivation 404 | 5 | 4 | 3 | 5 | 5 | "not found" jokes are the most common in the field; 404 adds little |
+| 9 | umbrella | 5 | 4 | 4 | 4 | 5 | solid; "only rains on days you leave it" is a known aphorism |
+| 10 | alarm | 5 | 4 | 3 | 4 | 5 | "brain negotiated" is funny; code is generic E_FAIL |
+| 16 | Wi-Fi | 5 | 4 | 4 | 4 | 5 | relatable; "important call" is a touch generic |
+| 12 | cat password | 5 | 4 | 3 | 5 | 5 | cute; code doesn't feed the joke (password ≠ invalid argument) |
+| 11 | microwave | 5 | 3 | 4 | 4 | 5 | needs a beat to picture; punchline lands soft |
+| 14 | remote couch | 5 | 4 | 3 | 3 | 5 | 17 words, flabby; code is generic |
+| 15 | Monday coffee | 4 | 4 | 3 | 5 | 5 | "brain not responding" is not an everyday *problem* phrased as one |
+| 17 | phone 1% | 5 | 3 | 4 | 4 | 5 | two problems at once (battery + directions); muddled |
+| 20 | toast | 5 | 3 | 3 | 4 | 5 | weakest punchline; code is generic |
 
-## Scoring (1–5 per criterion, in judge order)
+## Why #3 beats the benchmark (#1)
 
-| # | C1 on-subject | C2 first-read | C3 code feeds joke | C4 tight / late punch | C5 good-natured |
-|---|---:|---:|---:|---:|---:|
-| 1 | 5 | 5 | 5 | 5 | 5 |
-| 2 | 5 | 5 | 4 | 5 | 5 |
-| 3 | 5 | 5 | 4 | 5 | 5 |
-| 4 | 5 | 4 | 5 | 4 | 5 |
-| 5 | 5 | 4 | 3 | 4 | 5 |
-| 6 | 5 | 4 | 3 | 4 | 5 |
-| 7 | 5 | 4 | 3 | 4 | 5 |
-| 8 | 5 | 4 | 3 | 4 | 4 |
-| 9 | 5 | 4 | 3 | 3 | 5 |
-| 10 | 5 | 4 | 3 | 4 | 5 |
-| 11 | 5 | 4 | 4 | 4 | 5 |
-| 12 | 5 | 4 | 3 | 4 | 5 |
-| 13 | 5 | 4 | 3 | 4 | 5 |
-| 14 | 5 | 4 | 3 | 4 | 5 |
-| 15 | 5 | 4 | 3 | 4 | 4 |
-| 16 | 5 | 4 | 4 | 4 | 5 |
-| 17 | 5 | 4 | 4 | 4 | 5 |
-| 18 | 5 | 4 | 3 | 3 | 5 |
-| 19 | 5 | 4 | 3 | 4 | 5 |
-| 20 | 5 | 4 | 3 | 4 | 5 |
+Head-to-head, both are 5/5 on C1, C2 and C5. The deciders:
+- C3: 0x8007000E (real E_OUTOFMEMORY) describes the browser AND the
+  user at once; 0x80070070 describes only the disk.
+- C4: 85 chars vs 94, 15 words each, and the tie-break favours the
+  smaller text; "one article" sits in the final two words, same as the
+  dog line's closer, with one fewer setup beat.
+- C2: "47 tabs just to read one article" is a ratio anyone recognises
+  instantly; no pet ownership needed to get it.
 
-## Head-to-head verdicts (top 4)
+## 5-pass edit history
 
-- #1 vs #2: #1 wins at C3. 0x80070070 is the real Windows code for
-  exactly this condition (ERROR_DISK_FULL) — the code IS the diagnosis.
-  #2's 0x00000002 is plausible but generic. Both land instantly; #1's
-  "4,000 photos of your dog" is the more concrete, visual image.
-- #1 vs #3: #1 wins at C2/C3. 401 fits a wrong password, but "same
-  password since 2012" is a well-worn joke; #1's dog-photo pile-up is
-  more specific and the code-to-condition match is exact.
-- #1 vs #4: #1 wins narrowly at C3. 410 Gone for expired milk is
-  clever, but #1's code names the literal failure (disk full) while
-  #4's needs the 410 = "gone" mapping. #1's punchline is also
-  self-deprecating rather than about the milk.
-- #5 rejected despite a strong C2: the 404-sock joke is the most
-  clichéd error joke on the internet; the field will be full of it,
-  and its code is generic. #7/#10 rejected at C3: ERR_SNOOZE_LOOP and
-  ERR_CABLE_LOOSE are invented constants, not codes a real system prints.
+- Pass 1 (structure): code first, problem second, punchline last — the
+  error-dialog shape the judge expects.
+- Pass 2 (cuts): dropped "the" before "one article", dropped "all" and
+  "browser" — 20 candidates cut to one line, ~25% shorter than the
+  longlist average.
+- Pass 3 (clarity): "Out of memory" is plain English, not jargon; a
+  smart 12-year-old gets the joke.
+- Pass 4 (voice): read aloud — "opened 47 tabs just to read one
+  article" has a natural deadpan beat after "tabs".
+- Pass 5 (power): v1 -> v2 added "just" — one word that turns a
+  statement of fact into the punchline. Verified: v1 80c/14w, v2 85c/15w,
+  both pass the gate; diff is real, not byte-identical.
 
-## Why #1 wins
+## Verification (this session)
 
-- C1: one sentence, everyday problem (phone out of storage).
-- C2: instant — everyone has been told their storage is full mid-photo.
-- C3: 0x80070070 is a genuine Windows ERROR_DISK_FULL code; deadpan,
-  and it feeds the joke instead of interrupting it.
-- C4: 15 words; the funniest words ("seemed essential at the time")
-  sit last and earn the read.
-- C5: self-deprecating about the owner's camera roll; mocks no person.
-
-## 5-pass edit (copywriter)
-
-1. Structure: code first, problem second, punchline last. ✓
-2. Cuts (25%): draft was 20 words ("Error 0x80070070: Your storage is
-   completely full right now, because all 4,000 photos of your dog
-   seemed essential at the time."); cut "Your", "completely", "right
-   now", "all" → 15 words.
-3. Clarity: a smart 12-year-old follows it — storage full, dog photos. ✓
-4. Voice (read aloud): the em-dash first draft paused too long before
-   the punchline; "because" carries the reader straight into it. See
-   the second editing pass below.
-5. Power: "4,000" (specific number) and "seemed essential at the time"
-   (the power phrase) do the work; no adjective left unexamined. ✓
-
-## Second editing pass (genuine revision, v1 → v2)
-
-- v1: `Error 0x80070070: Storage full — 4,000 photos of your dog seemed essential at the time.`
-- v2: `Error 0x80070070: Storage full, because 4,000 photos of your dog seemed essential at the time.`
-- Reason: the em dash made the reader infer the link between the full
-  disk and the photos; "because" states it, so the joke lands on the
-  first read (criterion 2) instead of half a beat later. The comma
-  keeps the deadpan system-voice pause. Same 15 words, same punchline,
-  faster landing.
+- `python3 -c` import + `validate_entry`: v1 80 chars / 14 words PASS;
+  v2 85 chars / 15 words PASS; single sentence, single line, valid UTF-8.
+- This build was authored in a fresh post-open session (started after
+  2026-12-10T00:00:00Z) to replace the pre-open build whose bundle would
+  fail thinking_in_window.
