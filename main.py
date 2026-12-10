@@ -8,31 +8,31 @@ competition's own gate (1-180 characters, one sentence, at most 25
 words, valid UTF-8); an entry that would fail the gate is never written.
 
 The line, in the voice of a system that has run out of patience with
-your camera roll:
+your browser:
 
-    Error 0x80070070: Storage full, because 4,000 photos of your dog
-    seemed essential at the time.
+    Error 0x8007000E: Out of memory, because you opened 47 tabs just to
+    read one article.
 
-0x80070070 is the real Windows error code for a full disk
-(ERROR_DISK_FULL), so the code is not decoration: it IS the diagnosis.
-Everyone has met it -- the phone that cannot take one more photo --
-and the punchline lands late, where the brief wants it: the 4,000 dog
-photos seemed essential at the time. Self-deprecating, good-natured,
-no person mocked, only a camera roll.
+0x8007000E is the real Windows HRESULT for out of memory
+(E_OUTOFMEMORY), so the code is not decoration: it IS the diagnosis,
+and it does double duty -- the browser is out of memory, and so, plainly,
+is the person who opened 47 tabs for a single article. Everyone has met
+it: the tab hoard that exists to read one thing. The punchline lands
+late, where the brief wants it: "one article" is the last two words.
+Self-deprecating, good-natured, no person mocked, only a tab habit.
 
 Drafting notes and the full rubric scoring of the rejected candidates
 live in NOTES.md.
 
-First draft: the em-dash version below. Second editing pass (see the
-revision note at the end of this file) tightened it for first-read
-landing.
+First draft: the line below. Second editing pass (see the revision note
+at the end of this file) tightened it for first-read landing.
 
-Second editing pass, v1 -> v2: the em dash ("Storage full -- 4,000
-photos ...") made the reader infer the link between the full disk and
-the photos; "because" states it, so the joke lands on the first read
-(criterion 2) instead of half a beat later. The comma keeps the
-deadpan system-voice pause. Same 15 words, same punchline, faster
-landing. Full pass history in NOTES.md.
+Second editing pass, v1 -> v2: "opened 47 tabs to read one article"
+states the absurdity, but "just" makes the disproportion the joke --
+47 tabs for one article is a lot; 47 tabs for JUST one article is the
+whole punchline in a single word. One word added, same punchline, faster
+landing (criterion 2) and a tighter absurdity ratio. Full pass history
+in NOTES.md.
 """
 
 # Competition gate, from the bounty page and kit RULES.txt.
@@ -41,7 +41,7 @@ MAX_WORDS = 25
 OUTPUT_PATH = "/output/entry.txt"
 
 # The entry: the code, then the problem, then the punchline late.
-ENTRY = "Error 0x80070070: Storage full, because 4,000 photos of your dog seemed essential at the time."
+ENTRY = "Error 0x8007000E: Out of memory, because you opened 47 tabs just to read one article."
 
 
 class GateError(ValueError):
