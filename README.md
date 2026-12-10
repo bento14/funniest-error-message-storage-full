@@ -1,3 +1,7 @@
+[![make.fun · u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/bento14/funniest-error-message-storage-full/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/bento14/funniest-error-message-storage-full/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+
 # Funniest Error Message for Real Life Wins
 
 Make.fun entry: one single-sentence error message for an everyday human
@@ -28,6 +32,7 @@ python3 main.py
 
 ## Competition
 
+- Bounty: [Funniest Error Message for Real Life Wins](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 - Slug: `u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`
 - Prize: $2, top 10 paid. Entry is free.
 - Round 1 cutoff: Dec 11 00:00 UTC (07:00 WIB). Final: Dec 13 00:00 UTC.
