@@ -62,8 +62,13 @@ def validate_entry(text):
         raise GateError(f"entry is {len(text)} chars, over the {MAX_CHARS}-char gate")
     if len(text.split()) > MAX_WORDS:
         raise GateError(f"entry is {len(text.split())} words, over the {MAX_WORDS}-word cap")
-    if "\n" in text or "\r" in text:
+    if "\n" in text or "\r" in text or "\t" in text:
         raise GateError("entry must be a single line")
+    if "  " in text:
+        # A double space reads as a typo in a deadpan system message
+        # and wastes a character of the 180-char gate; refuse it so a
+        # future edit cannot ship one silently.
+        raise GateError("entry must not contain double spaces")
     if text.count(".") != 1 or not text.endswith("."):
         raise GateError("entry must be exactly one sentence")
     try:
