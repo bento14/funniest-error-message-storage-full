@@ -1,38 +1,41 @@
 #!/usr/bin/env python3
-"""Make.fun entry: "Funniest Error Message for Real Life Wins".
+"""Make.fun entry v2: "Funniest Error Message for Real Life Wins".
 
 One error message, one file: write a single sentence of plain text to
 /output/entry.txt and nothing else -- no trailing newline, no second
 line, no explainer. Before writing, the line is checked against the
 competition's own gate (1-180 characters, one sentence, at most 25
-words, valid UTF-8); an entry that would fail the gate is never written.
+words, valid UTF-8); an entry that would fail the gate is never
+written.
 
-The line, in the voice of a system that has run out of patience with
-your browser:
+The line, in the voice of a fridge that has run out of patience:
 
-    Error 0x8007000E: Out of memory, because you opened 47 tabs just to
-    read one article.
+    Error 429 Too Many Requests: you have checked the fridge six
+    times in ten minutes; the leftovers have not respawned.
 
-0x8007000E is the real Windows HRESULT for out of memory
-(E_OUTOFMEMORY), so the code is not decoration: it IS the diagnosis,
-and it does double duty -- the browser is out of memory, and so, plainly,
-is the person who opened 47 tabs for a single article. Everyone has met
-it: the tab hoard that exists to read one thing. The punchline lands
-late, where the brief wants it: "one article" is the last two words.
-Self-deprecating, good-natured, no person mocked, only a tab habit.
+429 is the real HTTP status for rate limiting, so the code is not
+decoration: it literally counts the six fridge checks. Everyone has
+done it -- opened the fridge again ten minutes later as if new food
+might have spawned in the meantime. The punchline sits last, where
+the brief wants it: "respawned". Self-deprecating, good-natured, no
+person mocked, only a fridge habit.
 
-Drafting notes and the full rubric scoring of the rejected candidates
-live in NOTES.md.
+v2 replaces v1 (47 tabs / out of memory), which dropped from
+1450/2962 to 2500/3941: a screen problem in a real-life contest, and
+the most saturated premise in the field. Drafting notes, the 25
+candidates, the sliced head-to-head gate against v1 and the 5-pass
+edit history live in NOTES.md.
 
-First draft: the line below. Second editing pass (see the revision note
-at the end of this file) tightened it for first-read landing.
+First draft: "Error 429 Too Many Requests: you have opened the
+fridge six times in the last ten minutes hoping new food would
+appear, but the leftovers have still not respawned." (29 words.)
 
-Second editing pass, v1 -> v2: "opened 47 tabs to read one article"
-states the absurdity, but "just" makes the disproportion the joke --
-47 tabs for one article is a lot; 47 tabs for JUST one article is the
-whole punchline in a single word. One word added, same punchline, faster
-landing (criterion 2) and a tighter absurdity ratio. Full pass history
-in NOTES.md.
+Second editing pass, draft -> final: "opened" became "checked" (the
+behaviour is checking, not opening), "hoping new food would appear"
+was cut because "respawned" already implies it, and "still" was cut
+for deadpan -- the system is not exasperated, it is simply reporting
+that the leftovers have not respawned. 29 words down to 20, same
+punchline, faster landing. Full pass history in NOTES.md.
 """
 
 # Competition gate, from the bounty page and kit RULES.txt.
@@ -40,8 +43,11 @@ MAX_CHARS = 180
 MAX_WORDS = 25
 OUTPUT_PATH = "/output/entry.txt"
 
-# The entry: the code, then the problem, then the punchline late.
-ENTRY = "Error 0x8007000E: Out of memory, because you opened 47 tabs just to read one article."
+# The entry: the code, then the behaviour, then the punchline late.
+ENTRY = (
+    "Error 429 Too Many Requests: you have checked the fridge six "
+    "times in ten minutes; the leftovers have not respawned."
+)
 
 
 class GateError(ValueError):
